@@ -1,0 +1,8 @@
+{
+  "name": "APP CHẤM TRẮC NGHIỆM 3 LOẠI CÂU HỎI",
+  "description": "Hệ thống chấm điểm phiếu trắc nghiệm tự động sử dụng AI Gemini Vision để nhận diện và chấm điểm phần I, II, III.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
